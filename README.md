@@ -1,7 +1,7 @@
 # tstorage-items
 
 The seeder half of a two-stage ArchiveTeam-style project for
-[tstorage.info](https://tstorage.info/). [`tstorage-grab`](https://github.com/kanuvutiq/tstorage-grab)'s
+[tstorage.info](https://tstorage.info/). [`tstorage-grab`](https://github.com/snavorious/tstorage-grab)'s
 `pipeline.py` is stage two: it consumes `file:<code>` items a tracker hands
 it. This is stage one, which the project would otherwise be missing -- a
 warrior draining whatever the tracker holds would stop as soon as it ran
